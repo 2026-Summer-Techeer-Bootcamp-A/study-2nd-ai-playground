@@ -1,0 +1,28 @@
+{
+  "env": {
+    "ECC_CONTEXT_MONITOR_COST_WARNINGS": "off"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[리마인더] 코드를 바꿨어요. 커밋 전에 backend는 pytest, frontend는 npm run build로 확인하세요.'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/scripts/usage-report.js\""
+          }
+        ]
+      }
+    ]
+  }
+}

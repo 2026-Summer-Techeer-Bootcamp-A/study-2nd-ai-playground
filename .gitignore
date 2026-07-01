@@ -1,0 +1,24 @@
+# 팀 전략 문서(로컬 보관, 커밋 제외 - 기존 설정 유지)
+claude-codex-strategy.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Env / secrets
+.env
+*.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# SDD 진행 원장(스크래치)
+.superpowers/
